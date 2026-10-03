@@ -10,7 +10,8 @@
         <div class="p-3 flex justify-between items-center mx-9">
             <div class="text-5xl"><i class="fa-solid fa-user-astronaut"></i></div>
             
-        <div class="flex gap-12 ">
+            <div class="lg:hidden text-3xl"><i class="fa-solid fa-bars"></i></div>
+        <div class="lg:flex lg:gap-12 hidden lg:block">
             <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">HOME</a>
             <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">RESUME</a>
             <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">ABOUT ME</a>
@@ -19,45 +20,113 @@
         </div>
     </nav>
 </head>
-<body><main>
-    <div class="flex justify-center items-center bg-black  px-12 pb-24">
+<body>
+    <main>
+    <div class="flex justify-center lg:items-center bg-black  lg:px-12 md:px-12 px-6 py-10 lg:pb-24 lg:flex-row flex-col-reverse md:flex-row">
         <div class="">
-            <p class="text-red-500 text-3xl font-medium">Hello, My Name is</p>
-            <h1 class="text-5xl font-bold mt-7 text-white">IBRAHIM ABDULBAQI</h1>
-            <div class="w-1/2 mt-2">
-                <p class="text-gray-400"> - A passionate and dedicated junior web developer, driven by the ever-evolving world of technology and it's limitless possibilities.</p>
+            <p class="text-red-500 text-3xl font-medium mt-4 md:mt-0">Hello, My Name is</p>
+            <h1 class="lg:text-5xl text-3xl lg:font-bold lg:mt-7 text-white">IBRAHIM ABDULBAQI</h1>
+            <div class="lg:w-1/2 md:w-1/2  mt-2">
+                <p class="text-gray-400 lg:leading-8  leading-7"> - A passionate and dedicated junior web developer, driven by the ever-evolving world of technology and it's limitless possibilities. My technical skills include proficiency in HTML, CSS, JavaScript, and various frontend frameworks such as React and Next.js.</p>
             </div>
-            <button class="bg-red-500 p-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105 mt-6">Contact me</button>
+            
+            <button class="bg-red-500 p-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105 mt-6">Contact me</button> <br><br>
+            <hr class="lg:mr-72 hidden lg:block">
+            <p class="lg:block hidden text-gray-400 text-4xl pt-6"><i class="fa-regular fa-circle-dot"></i> Currently available for projects</p>
         </div>
         
-        <div>
-            <img class="w-80" src="01.jpg" alt="">
+        <div class="">
+            <img class="h-56 w-96 lg:h-[500px] lg:w-[850px] md:h-[400px] md:w-[850px]" src="01.jpg" alt="">
         </div>
     </div>
     
     </main>
 
     <main  class="bg-[rgb(20,20,20)]">
-        <div class="flex justify-center items-center  gap-52 p-9">
-            <div class="">
-                <img class="w-96 h-[500px]" src="02.jpg" alt="" >
+        <div class="flex justify-center items-center md:justify-between  lg:gap-64 lg:p-10 lg:flex-row md:px-14 pb-14 md:pb-0">
+
+            <div class="lg:ml-2 lg:block hidden">
+                <img class="lg:w-96 lg:h-[550px]" src="02.jpg" alt="" >
             </div>
 
-            <div>
-                <p class="text-2xl font-medium text-white"><i class="fa-solid fa-square-caret-right text-red-500"></i> About me</p>
-                <p class="mt-4 font-extrabold text-3xl text-white">Who Am I</p>
+            <div class="">
+                <p class="lg:text-1xl text-3xl font-medium text-white px-6 mt-8 lg:mt-0 md:px-0"><i class="fa-solid fa-square-caret-right text-red-500"></i> About me</p>
+                <p class="mt-4 font-extrabold lg:text-3xl text-white px-6 md:px-0">Who Am I</p>
                 
-                <P class="max-w-prose text-gray-400 mt-2">My name is Ibrahim Abdulbaqi, and I am a passionate frontend web developer. I have always been fascinated by the intersection of design and technology, and I am thrilled to be able to bring my creative ideas to life through coding. My primary focus is on frontend development, where I excel in crafting beautiful user interfaces that are both visually appealing and user-friendly. My technical skills include proficiency in HTML, CSS, JavaScript, and various frontend frameworks such as React and Next.js. I am well-versed in responsive design principles, ensuring that websites look great and function seamlessly across different devices and screen sizes. Continuously learning and staying up-to-date with the latest trends and technologies is a priority for me. I am always exploring new tools, frameworks, and techniques to enhance my skills and deliver cutting-edge solutions to my clients.</P>
+                <P class="lg:max-w-prose md:max-w-full md:text-center lg:text-justify leading-8  lg:leading-normal text-gray-400 mt-2 md:px-0 px-6">My name is Ibrahim Abdulbaqi, and I am a passionate frontend web developer. I have always been fascinated by the intersection of design and technology, and I am thrilled to be able to bring my creative ideas to life through coding. My primary focus is on frontend development, where I excel in crafting beautiful user interfaces that are both visually appealing and user-friendly.  <span class="hidden md:block  lg:block">I am well-versed in responsive design principles, ensuring that websites look great and function seamlessly across different devices and screen sizes. Continuously learning and staying up-to-date with the latest trends and technologies is a priority for me. I am always exploring new tools, frameworks, and techniques to enhance my skills and deliver cutting-edge solutions to my clients.</span></P>
 
-                <div class=" flex gap-3 mt-8">
-                    <button class="bg-gray-600 px-16 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-html5"></i> HTML</button>
-                    <button class="bg-gray-600 px-16 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-css3"></i> CSS</button>
-                    <button class="bg-gray-600 px-16 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-js"></i> JAVASCRIPT</button>
+                <div class=" flex items-center justify-center lg:flex-row bg-black gap-8 p-4 lg:mx-5 mt-4 ">
+                    <button class="bg-gray-600 lg:px-10 px-4 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-html5"></i> HTML</button>
+                    <button class="bg-gray-600 lg:px-10 px-4 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-css3"></i> CSS</button>
+                    <button class="bg-gray-600 lg:px-10 px-4 py-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105"><i class="fa-brands fa-js"></i> JAVASCRIPT</button>
                 </div>
 
-                <button class="bg-red-500 p-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105 mt-6">Download CV</button>
+                <button class="bg-red-500 p-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105 mt-6 mx-6">Download CV</button>
             </div>
         </div>
     </main>
+
+    <main class="bg-black md:p-12">
+        <p class="lg:text-1xl text-3xl font-medium text-white px-6 pt-6 md:pt-0 lg:mt-0  md:px-0"><i class="fa-solid fa-square-caret-right text-red-500"></i> My Services</p>
+        
+        <p class="mt-4 font-bold px-6 md:px-0 text-3xl text-white">What can I do</p>
+        
+        <div class="flex justify-center items-center lg:gap-12 gap-2 px-6 mt-6 md:px-0">
+            
+            <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 rounded-lg hover:-translate-y-0.5 hover:scale-105 transition-all p-4 lg:py-0 py-5 ">
+                <div class="flex items-center lg:block md:block">
+                <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-pen-fancy "></i></p>
+                <p class="text-gray-400 text-2xl font-bold text-center md:text-3xl my-2 ">Creative Design</p> </div>
+                <p class="text-gray-400 text-[11px]  lg:text-base lg:text-left text-center md:text-2xl">Leveraging artistic elements and aesthetic principles to craft  appealing and engaging user experiences.</p>
+            </div>
+
+            <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg p-5 lg:py-0 py-6 md:py-5">
+                <div class="flex items-center lg:block md:block">
+                <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-code"></i></p>
+                <p class="text-gray-400 text-2xl font-bold text-center my-2 md:text-3xl sm:px-4">Clean Code</p></div>
+                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left md:text-2xl text-center">Writing code that is well structured, readable and maintainable, it involves following coding best pratices.</p>
+            </div>
+            
+            <div class="bg-[rgb(31,31,31)] px-10 py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg hidden lg:block">
+                <p class="text-red-500 text-center text-4xl"><i class="fa-solid fa-laptop"></i></p>
+                <p class="text-gray-400 lg:text-2xl lg:font-bold lg:text-center lg:my-2">User Interface</p>
+                <p class="text-gray-400">Creating Intuitive and user-friendly designs that priotize usability, and a seamless user experience.</p>
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center gap-2 lg:gap-12 px-6 mt-6 md:px-0">
+            
+            <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 rounded-lg  hover:-translate-y-0.5 hover:scale-105 transition-all p-5 lg:ml-0">
+                <div class="flex items-center lg:block md:block">
+                <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-pen-fancy "></i></p>
+                <p class="text-gray-400 text-1xl lg:text-2xl font-bold text-center my-2 lg:py-0 py-2 md:text-3xl">User Experience</p> </div>
+                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left text-center md:text-2xl">Undestanding user behaviours, and preferences to create interfaces that is intuitive efficeint, aesthetic to use</p>
+            </div>
+
+            <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg p-5">
+                <div class="flex items-center lg:block md:block">
+                <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-code"></i></p>
+                <p class="text-gray-400 text-1xl lg:text-2xl font-bold text-center my-2 sm:px-4 md:text-3xl md:py-2">Fast Support</p></div>
+                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left text-center md:text-2xl">Addresing and resolving user-reported issues,enquiries or inquires related to the website or to the application.</p>
+            </div>
+            
+            <div class="bg-[rgb(31,31,31)] px-10 py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg hidden lg:block">
+                <p class="text-red-500 text-center text-4xl"><i class="fa-solid fa-laptop"></i></p>
+                <p class="text-gray-400 lg:text-2xl lg:font-bold lg:text-center lg:my-2">Branding</p>
+                <p class="text-gray-400">Creating  cohesive brand experiences through the use of logos, typography, and other branding assests.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <main class="flex justify-center items-center lg:gap-32 lg:p-10 p-7 gap-0 bg-[rgb(20,20,20)]">
+        <div>
+            <p class="lg:font-extrabold lg:text-5xl text-white font-bold text-3xl">Lets work on your next project</p>
+            <p class="text-gray-400 mt-4 w-2/3 leading-7">Collaboration is key! let join forces and combine our skills to tackle your next project with a powerful synergy that guarantee success.</p>
+        </div>
+
+        <div><button class="bg-red-500 p-2 rounded-md text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-black hover:-translate-y-0.5 hover:scale-105 mt-6">Contact me</button></div>
+    </main>
+
 </body>
 </html>
