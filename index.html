@@ -12,16 +12,16 @@
             
             <div class="lg:hidden text-3xl"><i class="fa-solid fa-bars"></i></div>
         <div class="lg:flex lg:gap-12 hidden lg:block">
-            <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">HOME</a>
-            <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">RESUME</a>
-            <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">ABOUT ME</a>
-            <a href="" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">CONTACT</a>
+            <a href="#home" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">HOME</a>
+            <a href="#service" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">SERVICE</a>
+            <a href="#about-me" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">ABOUT ME</a>
+            <a href="#contact" class="transition-all duration-300 ease-in-out hover:text-red-300 hover:-translate-y-0.5 hover:scale-105">CONTACT</a>
         </div>
         </div>
     </nav>
 </head>
 <body>
-    <main>
+    <main id="home">
     <div class="flex justify-center lg:items-center bg-black  lg:px-12 md:px-12 px-6 py-10 lg:pb-24 lg:flex-row flex-col-reverse md:flex-row">
         <div class="">
             <p class="text-red-500 text-3xl font-medium mt-4 md:mt-0">Hello, My Name is</p>
@@ -42,7 +42,7 @@
     
     </main>
 
-    <main  class="bg-[rgb(20,20,20)]">
+    <main id="about-me" class="bg-[rgb(20,20,20)]">
         <div class="flex justify-center items-center md:justify-between  lg:gap-64 lg:p-10 lg:flex-row md:px-14 pb-14 md:pb-0">
 
             <div class="lg:ml-2 lg:block hidden">
@@ -66,60 +66,60 @@
         </div>
     </main>
 
-    <main class="bg-black md:p-12">
+    <main id="service" class="bg-black md:p-12">
         <p class="lg:text-1xl text-3xl font-medium text-white px-6 pt-6 md:pt-0 lg:mt-0  md:px-0"><i class="fa-solid fa-square-caret-right text-red-500"></i> My Services</p>
         
         <p class="mt-4 font-bold px-6 md:px-0 text-3xl text-white">What can I do</p>
         
-        <div class="flex justify-center items-center lg:gap-12 gap-2 px-6 mt-6 md:px-0">
+        <div class="flex justify-center items-center lg:gap-12 gap-2 px-6 mt-6 md:px-0 lg:flex-row flex-col">
             
             <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 rounded-lg hover:-translate-y-0.5 hover:scale-105 transition-all p-4 lg:py-0 py-5 ">
                 <div class="flex items-center lg:block md:block">
                 <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-pen-fancy "></i></p>
-                <p class="text-gray-400 text-2xl font-bold text-center md:text-3xl my-2 ">Creative Design</p> </div>
-                <p class="text-gray-400 text-[11px]  lg:text-base lg:text-left text-center md:text-2xl">Leveraging artistic elements and aesthetic principles to craft  appealing and engaging user experiences.</p>
+                <p class="text-gray-400 text-3xl font-bold lg:text-center md:text-center md:text-3xl my-2 lg:px-0 px-3">Creative Design</p> </div>
+                <p class="text-gray-400 text-[18px] md:text-center lg:text-base text-left">Leveraging artistic elements and aesthetic principles to craft  appealing and engaging user experiences.</p>
             </div>
 
             <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg p-5 lg:py-0 py-6 md:py-5">
                 <div class="flex items-center lg:block md:block">
                 <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-code"></i></p>
-                <p class="text-gray-400 text-2xl font-bold text-center my-2 md:text-3xl sm:px-4">Clean Code</p></div>
-                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left md:text-2xl text-center">Writing code that is well structured, readable and maintainable, it involves following coding best pratices.</p>
+                <p class="text-gray-400 text-3xl font-bold lg:text-center my-2 md:text-center md:text-3xl lg:px-0 px-3">Clean Code</p></div>
+                <p class="text-gray-400 text-[18px] lg:text-base text-left md:text-2xl md:text-center">Writing code that is well structured, readable and maintainable, it involves following coding best pratices.</p>
             </div>
             
             <div class="bg-[rgb(31,31,31)] px-10 py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg hidden lg:block">
                 <p class="text-red-500 text-center text-4xl"><i class="fa-solid fa-laptop"></i></p>
-                <p class="text-gray-400 lg:text-2xl lg:font-bold lg:text-center lg:my-2">User Interface</p>
+                <p class="text-gray-400 lg:text-3xl lg:font-bold lg:text-center lg:my-2">User Interface</p>
                 <p class="text-gray-400">Creating Intuitive and user-friendly designs that priotize usability, and a seamless user experience.</p>
             </div>
         </div>
 
-        <div class="flex justify-center items-center gap-2 lg:gap-12 px-6 mt-6 md:px-0">
+        <div class="flex justify-center items-center gap-2 lg:gap-12 px-6 lg:mt-6 mt-2 md:px-0 pb-5 lg:pb-0 lg:flex-row flex-col">
             
             <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 rounded-lg  hover:-translate-y-0.5 hover:scale-105 transition-all p-5 lg:ml-0">
                 <div class="flex items-center lg:block md:block">
                 <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-pen-fancy "></i></p>
-                <p class="text-gray-400 text-1xl lg:text-2xl font-bold text-center my-2 lg:py-0 py-2 md:text-3xl">User Experience</p> </div>
-                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left text-center md:text-2xl">Undestanding user behaviours, and preferences to create interfaces that is intuitive efficeint, aesthetic to use</p>
+                <p class="text-gray-400 text-3xl font-bold my-2 lg:text-center md:text-3xl lg:px-0 px-3 md:text-center">User Experience</p> </div>
+                <p class="text-gray-400 text-[18px] lg:text-base text-left md:text-2xl md:text-center">Undestanding user behaviours, and preferences to create interfaces that is intuitive efficeint, aesthetic to use</p>
             </div>
 
             <div class="bg-[rgb(31,31,31)] lg:px-10 lg:py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg p-5">
                 <div class="flex items-center lg:block md:block">
                 <p class="text-red-500 text-center lg:text-4xl text-2xl"><i class="fa-solid fa-code"></i></p>
-                <p class="text-gray-400 text-1xl lg:text-2xl font-bold text-center my-2 sm:px-4 md:text-3xl md:py-2">Fast Support</p></div>
-                <p class="text-gray-400 text-[10px] lg:text-base lg:text-left text-center md:text-2xl">Addresing and resolving user-reported issues,enquiries or inquires related to the website or to the application.</p>
+                <p class="text-gray-400 text-3xl font-bold text-center sm:px-4 md:text-3xl md:py-2 lg:px-0 px-3">Fast Support</p></div>
+                <p class="text-gray-400 text-[18px] lg:text-base text-left md:text-2xl md:text-center">Addresing and resolving user-reported issues,enquiries or inquires related to the website or to the application.</p>
             </div>
             
             <div class="bg-[rgb(31,31,31)] px-10 py-2 hover:-translate-y-0.5 hover:scale-105 transition-all rounded-lg hidden lg:block">
                 <p class="text-red-500 text-center text-4xl"><i class="fa-solid fa-laptop"></i></p>
-                <p class="text-gray-400 lg:text-2xl lg:font-bold lg:text-center lg:my-2">Branding</p>
+                <p class="text-gray-400 lg:text-3xl lg:font-bold lg:text-center lg:my-2">Branding</p>
                 <p class="text-gray-400">Creating  cohesive brand experiences through the use of logos, typography, and other branding assests.</p>
             </div>
         </div>
 
     </main>
 
-    <main class="flex justify-center items-center lg:gap-32 lg:p-10 p-7 gap-0 bg-[rgb(20,20,20)]">
+    <main id="contact" class="flex justify-center items-center lg:gap-32 lg:p-10 p-7 gap-0 bg-[rgb(20,20,20)]">
         <div>
             <p class="lg:font-extrabold lg:text-5xl text-white font-bold text-3xl">Lets work on your next project</p>
             <p class="text-gray-400 mt-4 w-2/3 leading-7">Collaboration is key! let join forces and combine our skills to tackle your next project with a powerful synergy that guarantee success.</p>
